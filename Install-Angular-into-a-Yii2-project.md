@@ -36,6 +36,11 @@ Finally, in order to tell Yii to load this new `BowerAsset` class, let's add it 
 `assets/AppAsset.php`
 
 ```
+public $js = [
+  . . .
+  'js/application.js'
+  . . .
+];
 public $depends = [
   . . .
   'app\assets\BowerAsset',
