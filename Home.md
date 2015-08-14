@@ -2,4 +2,4 @@
 
 These pages are auxiliary walkthroughs for the [Yii2-Angular](http://vybeauregard.github.io/Yii2-angular) tutorial.
 
-* [Configuring your environment](Configuring-your-environment)
+* [Install Angular into a Yii2 project](Install-Angular-into-a-Yii2-project)
