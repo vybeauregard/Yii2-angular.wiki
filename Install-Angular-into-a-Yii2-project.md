@@ -48,4 +48,4 @@ public $depends = [
 ];
 
 ```
-Angular should now be loading into your project along with everything else. Check the network tab of your browser's developer tools and refresh to see if `angular.min.js` is loading. 
+Angular should now be loading into your project along with everything else. Check the network tab of your browser's developer tools and refresh to see if `angular.min.js` is loading. It should also be throwing an error because it can't find `js/application.js`. We'll be creating that file later.
