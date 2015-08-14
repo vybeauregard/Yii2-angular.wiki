@@ -1,1 +1,5 @@
-Welcome to the Yii2-angular wiki!
+#Welcome to the Yii2-Angular wiki!
+
+These pages are auxiliary walkthroughs for the [Yii2-Angular](http://vybeauregard.github.io/Yii2-angular) tutorial.
+
+* [Configuring your environment](Configuring-your-environment)
