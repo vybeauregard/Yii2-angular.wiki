@@ -1,8 +1,7 @@
 Here's a basic walkthrough on how to install Angular into a Yii2 project. We'll assume you've already loaded up Yii2 and you're ready to go!
 
-[Home](Home)
-
-[Tutorial]()
+* [Home](Home)
+* [Tutorial](http://vybeauregard.github.io/Yii2-angular)
 
 In `composer.json`:
 ```
@@ -53,3 +52,6 @@ public $depends = [
 
 ```
 Angular should now be loading into your project along with everything else. Check the network tab of your browser's developer tools and refresh to see if `angular.min.js` is loading. It should also be throwing an error because it can't find `js/application.js`. We'll be creating that file later.
+
+* [Return to Wiki](Home)
+* [Return to Tutorial](http://vybeauregard.github.io/Yii2-angular)
